@@ -12,9 +12,17 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
-
-Add code here
+```
+s = "google"
+rev = s[::-1]
+if s == rev:
+    print(s, "is a palindrome")
+else:
+    print(s, "is not a palindrome")
+```
 
 ## Output
+<img width="577" height="400" alt="Screenshot 2026-12-16 153709" src="https://github.com/user-attachments/assets/ec6acc7c-c8c7-4cee-890e-6fcc4f5bc9ea" />
 
 ## Result
+Thus the Python program to check if a string is a palindrome without built-in functions was executed successfully and the output is verified.
