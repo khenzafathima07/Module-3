@@ -10,8 +10,14 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+```
+x = ('p', 'y', 't', 'h', 'o', 'n', 5, 8, 10)
+print("'n' in tuple:", 'n' in x)
+print("8 in tuple:", 8 in x)
+```
 
 ## Output
+<img width="555" height="347" alt="Screenshot 2026-12-16 153912" src="https://github.com/user-attachments/assets/911f29d1-39a2-45b4-9b20-f66ef98b31f7" />
 
 ## Result
+Thus the Python program to check element existence in a tuple was executed successfully and the output is verified.
